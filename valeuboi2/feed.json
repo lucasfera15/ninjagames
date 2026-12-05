@@ -1,0 +1,14 @@
+{
+  "formato": 1,
+  "noticia": {
+    "id": 1,
+    "data": "2026-12-04",
+    "titulo": "Bem-vindo ao Valeu Boi 2!",
+    "texto": "A vaquejada voltou! Jogue a Vaquejada, a Pneujada, a Corrida de Jumentos, a Pega de Boi e a Cavalgada: sozinho, com um amigo no mesmo aparelho, com amigos pela internet ou no Online.\n\nGanhe <sprite name=\"moeda\"> moedas nas provas e troque por skins e locutores na Customização."
+  },
+  "atualizacao": {
+    "android": { "versao": "", "notas": "", "url": "" },
+    "ios": { "versao": "", "notas": "", "url": "" },
+    "windows": { "versao": "", "notas": "", "url": "" }
+  }
+}
