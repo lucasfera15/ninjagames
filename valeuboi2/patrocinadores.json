@@ -3,22 +3,26 @@
     {
       "nome": "NinjaGames",
       "img": "https://img.itch.zone/aW1nLzQxNzAwNjQucG5n/original/%2FS12lz.png",
-      "url": "https://play.google.com/store/apps/dev?id=5692042955917870129"
+      "url": "https://play.google.com/store/apps/dev?id=5692042955917870129",
+      "order": 0
     },
     {
       "nome": "Smart DEV",
       "img": "https://i.imgur.com/KHmYBxP.png",
-      "url": "https://www.instagram.com/smartdev_sistemas"
+      "url": "https://www.instagram.com/smartdev_sistemas",
+      "order": 1
     },
     {
       "nome": "Fan Web Rádio",
       "img": "https://i.imgur.com/qWgYegn.png",
-      "url": "http://ouvimix.great-site.net/player?canalID=X9Bkax0qA1ozBTffbz0K"
+      "url": "http://ouvimix.great-site.net/player?canalID=X9Bkax0qA1ozBTffbz0K",
+      "order": 2
     },
     {
       "nome": "TechNinja Soluções",
       "img": "https://i.imgur.com/PG4182f.jpg",
-      "url": "https://www.instagram.com/techninjasolucoes/"
+      "url": "https://www.instagram.com/techninjasolucoes/",
+      "order": 3
     }
   ]
 }
