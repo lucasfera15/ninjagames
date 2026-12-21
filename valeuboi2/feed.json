@@ -7,7 +7,12 @@
     "texto": "O mais fiel jogo da vaqueirama está de volta! Agora na versão 2.0.0! Agora você pode jogar online com os seus amigos Vaquejada, Pneujada, Pega de Boi, Corrida de Jumentos e Cavalgada! Você também pode jogar com 2 jogadores por um controle no mesmo aparelho!"
   },
   "atualizacao": {
-    "android": { "versao": "", "notas": "", "url": "" },
+    "android": {
+  "versao": "2.0.2",
+  "notas": "Novidades:\n- Nas partidas online, o nome dos outros jogadores é exibido acima deles. Você pode desativar isso nas configurações do jogo\n\nAjustes:\n- Balanceado a dificuldade do Boi na Vaquejada\n- Melhorada a performance quando árvores estão presentes na tela\n\nCorreções:\n- Corrigido um bug que fazia as patas do boi crescerem e ficarem distorcidas quando ele se levantava após ser derrubado\n- Corrigido um bug que fazia o vaqueiro parceiro ficar parado de braços abertos em cima do cavalo em partidas online as vezes\n- Corrigido um bug que distorcia as crinas dos cavalos\n- Corrigido um bug que não mostrava as Faixas de Cal em alguns aparelhos",
+  "url": "https://play.google.com/store/apps/details?id=com.ninjagames.valeuboi"
+},
+
     "ios": { "versao": "", "notas": "", "url": "" },
     "windows": { "versao": "", "notas": "", "url": "" }
   }
