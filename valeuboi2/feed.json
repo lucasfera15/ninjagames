@@ -8,10 +8,10 @@
   },
   "atualizacao": {
     "android": {
-  "versao": "2.0.2",
-  "notas": "Novidades:\n- Nas partidas online, o nome dos outros jogadores é exibido acima deles. Você pode desativar isso nas configurações do jogo\n\nAjustes:\n- Balanceado a dificuldade do Boi na Vaquejada\n- Melhorada a performance quando árvores estão presentes na tela\n\nCorreções:\n- Corrigido um bug que fazia as patas do boi crescerem e ficarem distorcidas quando ele se levantava após ser derrubado\n- Corrigido um bug que fazia o vaqueiro parceiro ficar parado de braços abertos em cima do cavalo em partidas online as vezes\n- Corrigido um bug que distorcia as crinas dos cavalos\n- Corrigido um bug que não mostrava as Faixas de Cal em alguns aparelhos",
-  "url": "https://play.google.com/store/apps/details?id=com.ninjagames.valeuboi"
-},
+    "versao": "2.0.3",
+    "notas": "Novidades:\n- Câmera em Primeira Pessoa (em todos os modos, exceto na Pneujada)\n- Presentes Diários! Entre todo dia para resgatar!\n\nMelhorias:\n- Lista dos jogadores de uma partida online no menu de Pausa\n- Melhoria no feedback visual do botão de Correr\n- Melhoria de Gameplay na Vaquejada\n\nCorreções:\n- Ajuste no ícone do jogo\n- Correções de interface e câmeras\n- Correção na descida da montaria do vaqueiro",
+    "url": "https://play.google.com/store/apps/details?id=com.ninjagames.valeuboi"
+  },
 
     "ios": { "versao": "", "notas": "", "url": "" },
     "windows": { "versao": "", "notas": "", "url": "" }
