@@ -1,20 +1,20 @@
 {
   "formato": 1,
   "noticia": {
-    "id": 3,
-    "data": "2026-12-23",
-    "titulo": "O novo Valeu Boi chegou ao iOS! (iPhone e iPad)",
-    "texto": "A vaqueirama está completa! O novo Valeu Boi agora também está na App Store, com Vaquejada, Pneujada, Pega de Boi, Corrida de Jumentos e Cavalgada!\n\nQuem joga no Android e quem joga no iPhone correm juntos: crie uma sala, mande o código e chame os amigos!\n\nE tem atualização nova: a versão 2.0.4 já está disponível para Android e iOS. Atualize agora!"
+    "id": 4,
+    "data": "2026-12-29",
+    "titulo": "Chegou a Barraca de Tiro!",
+    "texto": "Tem novidade no parque! Na Barraca de Tiro, você compra os chumbinhos, mira, derruba os brindes e ganha moedas. É só tocar em Jogar!\n\nA Pega de Boi também está renovada: pule no boi, segure firme e tire a corda. Mas cuidado, que ele luta para fugir!\n\nE gostou da partida? Jogue novamente com a mesma turma, sem precisar buscar outra sala!\n\nA versão 2.0.5 já está disponível para Android e iOS. Atualize agora!"
   },
   "atualizacao": {
     "android": {
-      "versao": "2.0.4",
-      "notas": "Novidades:\n- O novo Valeu Boi chegou ao iPhone e ao iPad: jogue com os amigos dos dois lados!\n- Bloqueie ou denuncie um jogador tocando no nome dele\n\nCorreções:\n- Às vezes, o vídeo de moedas grátis não pagava as moedas\n- Outras pequenas correções\n\nE se você ainda não tinha a 2.0.3:\n- Câmera em Primeira Pessoa (em todos os modos, exceto na Pneujada)\n- Presentes Diários! Entre todo dia para resgatar!",
+      "versao": "2.0.5",
+      "notas": "Novidades:\n- Barraca de Tiro: mire, derrube os brindes e ganhe moedas\n- Pega de Boi renovada: pule no boi, segure e tire a corda. Ele luta para fugir!\n- Vaquejada com puxada e queda do boi mais reais\n- Jogar novamente: revanche na mesma sala, sem buscar de novo\n- Mensagens rápidas para a sua dupla e os adversários\n\nE também várias correções!",
       "url": "https://play.google.com/store/apps/details?id=com.ninjagames.valeuboi"
     },
     "ios": {
-      "versao": "2.0.4",
-      "notas": "O Valeu Boi está de cara nova!\n- Vaquejada nova: corra em dupla e seja o grande campeão\n- 4 modos novos: Pega de Boi, Corrida de Jumentos, Pneujada e Cavalgada\n- Jogue com os amigos ou online, com troféus e ranks\n- Câmera em Primeira Pessoa (em todos os modos, exceto na Pneujada)\n- Presentes Diários! Entre todo dia para resgatar!",
+      "versao": "2.0.5",
+      "notas": "Novidades:\n- Barraca de Tiro: mire, derrube os brindes e ganhe moedas\n- Pega de Boi renovada: pule no boi, segure e tire a corda. Ele luta para fugir!\n- Vaquejada com puxada e queda do boi mais reais\n- Jogar novamente: revanche na mesma sala, sem buscar de novo\n- Mensagens rápidas para a sua dupla e os adversários\n\nE também várias correções!",
       "url": "https://apps.apple.com/app/id6476430568"
     },
     "windows": { "versao": "", "notas": "", "url": "" }
