@@ -8,8 +8,8 @@
   },
   "atualizacao": {
     "android": {
-      "versao": "2.0.6",
-      "notas": "Novidades:\n- Faixas da pista mais visíveis, até de longe\n- Correção das faixas que não apareciam em alguns celulares",
+      "versao": "2.0.7",
+      "notas": "Correção:\n- O botão COMEÇAR da Vaquejada Online, que às vezes não respondia e abria a tela de denúncia",
       "url": "https://play.google.com/store/apps/details?id=com.ninjagames.valeuboi"
     },
     "ios": {
