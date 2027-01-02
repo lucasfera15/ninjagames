@@ -13,8 +13,8 @@
       "url": "https://play.google.com/store/apps/details?id=com.ninjagames.valeuboi"
     },
     "ios": {
-      "versao": "2.0.5",
-      "notas": "Novidades:\n- Barraca de Tiro: mire, derrube os brindes e ganhe moedas\n- Pega de Boi renovada: pule no boi, segure e tire a corda. Ele luta para fugir!\n- Vaquejada com puxada e queda do boi mais reais\n- Jogar novamente: revanche na mesma sala, sem buscar de novo\n- Mensagens rápidas para a sua dupla e os adversários\n\nE também várias correções!",
+      "versao": "2.0.7",
+      "notas": "Correção:\n- O botão COMEÇAR da Vaquejada Online, que às vezes não respondia e abria a tela de denúncia",
       "url": "https://apps.apple.com/app/id6476430568"
     },
     "windows": {
